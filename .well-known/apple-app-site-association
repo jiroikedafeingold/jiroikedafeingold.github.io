@@ -11,6 +11,17 @@
             "comment": "Shared Squirm cards"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "TJ8LYQ4D36.com.jirofeingold.carinaglide"
+        ],
+        "components": [
+          {
+            "/": "/carina-glide/view/*",
+            "comment": "Shared Carina Glide views"
+          }
+        ]
       }
     ]
   }
